@@ -1,0 +1,18 @@
+[
+  {
+    "question": "When did Apollo 11 land on the Moon?",
+    "expected_keywords": ["20 July 1969"]
+  },
+  {
+    "question": "Which wavelengths of light does chlorophyll absorb most strongly?",
+    "expected_keywords": ["blue", "red"]
+  },
+  {
+    "question": "Where do the light-dependent reactions of photosynthesis take place?",
+    "expected_keywords": ["thylakoid"]
+  },
+  {
+    "question": "How does retrieval-augmented generation reduce hallucinations?",
+    "expected_keywords": ["retrieved", "grounding"]
+  }
+]
